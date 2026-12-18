@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+node_modules/
+.openai/
+.env
+.env.*
+*.zip
+*.csv
+*.h5ad
+*.h5
+*.pkl
+*.ipynb
+*.parquet
+*.pdf
+NeuroCircuits_AI.html

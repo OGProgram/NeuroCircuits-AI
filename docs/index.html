@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>NeuroCircuits AI | Cohort overview</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="analysis.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap head">
+      <a class="wordmark" href="#overview" aria-label="NeuroCircuits AI home">
+        <img src="assets/mark.svg" width="39" alt="">
+        <span>NeuroCircuits <em>AI</em></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#overview"><i data-icon="grid"></i>Overview</a>
+        <a href="#donors"><i data-icon="people"></i>Donors</a>
+        <a href="#clustering"><i data-icon="stars"></i>AI clustering</a>
+      </nav>
+      <div class="tools">
+        <button class="help" id="guide" aria-label="Data guide" aria-haspopup="dialog"><i data-icon="book"></i><span>Data guide</span></button>
+        <span class="divider"></span>
+        <button class="avatar" id="about" aria-label="About the project by Mohammed Haque" aria-haspopup="dialog">MH</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" tabindex="-1" id="main">
+    <noscript>Enable JavaScript to explore the data in this app.</noscript>
+    <div id="intro"></div>
+    <div class="filters" role="group" aria-label="Cohort filters">
+      <label class="field"><i data-icon="brain"></i><select id="region" aria-label="Brain region"></select><i data-icon="down"></i></label>
+      <label class="field"><i data-icon="activity"></i><select id="status" aria-label="Cognitive status"></select><i data-icon="down"></i></label>
+      <label class="field"><i data-icon="layers"></i><select id="pathology" aria-label="AD pathology level"></select><i data-icon="down"></i></label>
+      <button id="reset" class="textbtn" hidden><i data-icon="reset"></i>Reset</button>
+      <button id="export" class="primary"><i data-icon="download"></i><span>Export CSV</span></button>
+    </div>
+    <div id="content"></div>
+  </main>
+  <footer class="wrap"><span>NeuroCircuits AI &nbsp;·&nbsp; Research use only</span><span>Data from the <a href="https://brain-map.org/consortia/sea-ad/our-data" target="_blank" rel="noopener">Allen Institute, SEA-AD (2026)</a></span></footer>
+  <dialog id="dialog" aria-labelledby="modalTitle">
+    <div class="modal-head"><h2 id="modalTitle"></h2><button class="icon-btn" id="close" aria-label="Close dialog" autofocus><i data-icon="x"></i></button></div>
+    <div id="modalContent"></div>
+  </dialog>
+  <div class="tip" id="tip" aria-hidden="true" hidden></div>
+  <div id="announce" class="sr" role="status"></div>
+  <div class="toast" role="status" id="toast" hidden></div>
+</body>
+</html>

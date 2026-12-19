@@ -4,7 +4,7 @@ Mohammed Haque · York College · Fall Semester 2026
 
 A small front end for exploring donor sampling and immune cell composition in the Seattle Alzheimer's Disease Brain Cell Atlas (SEA-AD). It runs in a browser and calculates its own groups from the included metadata. Analysis runs locally in the browser. No account, installation or API key is required.
 
-[**Open the live dashboard**](https://neurocircuits-seaad-lab.dicediguana7.chatgpt.site)
+[**Open the live dashboard**](https://ogprogram.github.io/NeuroCircuits-AI/)
 
 ## Run locally
 
